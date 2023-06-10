@@ -1,3 +1,5 @@
+import lib.transport
+import lib.session
 import argparse
 
 from certifi import contents, where
